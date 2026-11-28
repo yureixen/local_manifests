@@ -1,3 +1,12 @@
+# crDroid
+
+### onclite
+```bash
+mkdir -p .repo/local_manifests
+curl -o .repo/local_manifests/onclite.xml \
+  https://raw.githubusercontent.com/yureixen/local_manifests/sixteen/onclite/crdroid.xml
+```
+
 # Evolution X
 
 ### a51
