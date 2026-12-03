@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<manifest>
+
+  <remote name="deadend" fetch="https://github.com/deadendqg/" />
+  <remote name="los" fetch="https://github.com/LineageOS/" />
+
+  <!-- Device tree -->
+  <project path="device/xiaomi/ginkgo"
+           name="android_device_xiaomi_ginkgo"
+           remote="deadend"
+           revision="lineage-23.2"
+           clone-depth="1" />
+
+  <!-- Vendor blobs -->
+  <project path="vendor/xiaomi/ginkgo"
+           name="proprietary_vendor_xiaomi_ginkgo"
+           remote="deadend"
+           revision="lineage-23.2"
+           clone-depth="1" />
+
+  <!-- Kernel source -->
+  <project path="kernel/xiaomi/sm6125"
+           name="android_kernel_xiaomi_sm6125"
+           remote="los"
+           revision="lineage-23.2"
+           clone-depth="1" />
+
+  <!-- Xiaomi hardware/HAL -->
+  <project path="hardware/xiaomi"
+           name="android_hardware_xiaomi"
+           remote="los"
+           revision="lineage-23.2"
+           clone-depth="1" />
+
+</manifest>
