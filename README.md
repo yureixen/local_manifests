@@ -35,6 +35,13 @@ curl -o .repo/local_manifests/a51.xml \
 ### sweet
 ```bash
 mkdir -p .repo/local_manifests
+curl -o .repo/local_manifests/ginkgo.xml \
+  https://raw.githubusercontent.com/yureixen/local_manifests/sixteen/ginkgo/lineage.xml
+```
+
+### sweet
+```bash
+mkdir -p .repo/local_manifests
 curl -o .repo/local_manifests/sweet.xml \
   https://raw.githubusercontent.com/yureixen/local_manifests/sixteen/sweet/lineage.xml
 ```
