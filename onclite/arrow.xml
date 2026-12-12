@@ -25,6 +25,13 @@
            revision="lineage-20"
            clone-depth="1" />
 
+  <!-- Kernel clang -->
+  <project path="prebuilts/clang/kernel/linux-x86/clang-r416183b"
+           name="android_prebuilts_clang_kernel_linux-x86_clang-r416183b"
+           remote="los"
+           revision="lineage-20.0"
+           clone-depth="1" />
+
   <!-- Xiaomi hardware/HAL-->
   <project path="hardware/xiaomi"
            name="android_hardware_xiaomi"
