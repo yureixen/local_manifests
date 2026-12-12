@@ -3,6 +3,7 @@
 
   <remote name="ao" fetch="https://github.com/aosp-onclite/" />
   <remote name="los" fetch="https://github.com/LineageOS/" />
+  <remote name="ad" fetch="https://github.com/ArrowOS-Devices/" />
 
   <!-- Device tree -->
   <project path="device/xiaomi/onclite"
@@ -35,8 +36,8 @@
   <!-- Xiaomi hardware/HAL-->
   <project path="hardware/xiaomi"
            name="android_hardware_xiaomi"
-           remote="los"
-           revision="lineage-20"
+           remote="ad"
+           revision="arrow-13.1"
            clone-depth="1" />
 
 </manifest>
