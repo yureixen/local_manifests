@@ -4,6 +4,7 @@
   <remote name="deadend" fetch="https://github.com/deadendqg/" />
   <remote name="los" fetch="https://github.com/LineageOS/" />
   <remote name="yeep" fetch="https://github.com/YAAP/" />
+  <remote name="gl" fetch="https://gitlab.com/" />
 
   <!-- Device tree -->
   <project path="device/xiaomi/ginkgo"
@@ -31,6 +32,13 @@
            name="hardware_xiaomi"
            remote="yeep"
            revision="sixteen"
+           clone-depth="1" />
+
+  <remove-project name="GrapheneOS/platform_external_vanadium" />
+  <project path="external/vanadium"
+           name="GrapheneOS/platform_external_vanadium"
+           remote="gl"
+           revision="2026040300"
            clone-depth="1" />
 
 </manifest>
