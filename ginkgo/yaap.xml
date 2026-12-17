@@ -3,7 +3,7 @@
 
   <remote name="deadend" fetch="https://github.com/deadendqg/" />
   <remote name="los" fetch="https://github.com/LineageOS/" />
-  <remote name="yeep" fetch="https://github.com/YAAP/" />
+  <remote name="yeep" fetch="https://github.com/yaap/" />
   <remote name="gl" fetch="https://gitlab.com/" />
 
   <!-- Device tree -->
