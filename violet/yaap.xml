@@ -41,4 +41,11 @@
            revision="bka-2"
            clone-depth="1" />
 
+  <remove-project name="GrapheneOS/platform_external_vanadium" />
+  <project path="external/vanadium"
+           name="GrapheneOS/platform_external_vanadium"
+           remote="gl"
+           revision="2026040300"
+           clone-depth="1" />
+
 </manifest>
