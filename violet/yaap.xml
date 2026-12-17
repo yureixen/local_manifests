@@ -5,6 +5,7 @@
   <remote name="los" fetch="https://github.com/LineageOS/" />
   <remote name="yeep" fetch="https://github.com/yaap/" />
   <remote name="exd" fetch="https://github.com/Evolution-X-Devices/" />
+  <remote name="gl" fetch="https://gitlab.com/" />
 
   <!-- Device tree -->
   <project path="device/xiaomi/violet"
