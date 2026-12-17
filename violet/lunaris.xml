@@ -1,36 +1,21 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <manifest>
 
-  <remote name="yureixen" fetch="https://github.com/yureixen/" />
+  <remote name="deadend" fetch="https://github.com/deadendqg/" />
   <remote name="los" fetch="https://github.com/LineageOS/" />
-  <remote name="tm" fetch="https://github.com/TheMuppets/" />
   <remote name="exd" fetch="https://github.com/Evolution-X-Devices/" />
 
   <!-- Device tree -->
   <project path="device/xiaomi/violet"
            name="android_device_xiaomi_violet"
-           remote="yureixen"
+           remote="deadend"
            revision="lunaris-3"
-           clone-depth="1" />
-
-  <!-- Common device tree -->
-  <project path="device/xiaomi/sm6150-common"
-           name="android_device_xiaomi_sm6150-common"
-           remote="yureixen"
-           revision="sixteen"
            clone-depth="1" />
 
   <!-- Vendor blobs -->
   <project path="vendor/xiaomi/violet"
            name="proprietary_vendor_xiaomi_violet"
-           remote="yureixen"
-           revision="lineage-23"
-           clone-depth="1" />
-
-  <!-- Common vendor -->
-  <project path="vendor/xiaomi/sm6150-common"
-           name="proprietary_vendor_xiaomi_sm6150-common"
-           remote="tm"
+           remote="deadend"
            revision="lineage-23.2"
            clone-depth="1" />
 
@@ -52,7 +37,7 @@
   <project path="hardware/dolby"
            name="hardware_dolby"
            remote="exd"
-           revision="bka"
+           revision="bka-2"
            clone-depth="1" />
 
 </manifest>
