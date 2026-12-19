@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<manifest>
+
+  <remote name="deadend" fetch="https://github.com/deadendqg/" />
+  <remote name="los" fetch="https://github.com/LineageOS/" />
+  <remote name="ad" fetch="https://github.com/ArrowOS-Devices/" />
+
+  <!-- Device tree -->
+  <project path="device/xiaomi/violet"
+           name="android_device_xiaomi_violet"
+           remote="deadend"
+           revision="arrow-13"
+           clone-depth="1" />
+
+  <!-- Vendor blobs -->
+  <project path="vendor/xiaomi/violet"
+           name="proprietary_vendor_xiaomi_violet"
+           remote="deadend"
+           revision="lineage-20"
+           clone-depth="1" />
+
+  <!-- Kernel source -->
+  <project path="kernel/xiaomi/sm6150"
+           name="android_kernel_xiaomi_sm6150"
+           remote="los"
+           revision="lineage-20"
+           clone-depth="1" />
+
+  <!-- Xiaomi hardware/HAL-->
+  <project path="hardware/xiaomi"
+           name="android_hardware_xiaomi"
+           remote="ad"
+           revision="arrow-13.1"
+           clone-depth="1" />
+
+</manifest>
