@@ -86,3 +86,10 @@ mkdir -p .repo/local_manifests
 curl -o .repo/local_manifests/ginkgo.xml \
   https://raw.githubusercontent.com/yureixen/local_manifests/sixteen/ginkgo/yaap.xml
 ```
+
+### violet
+```bash
+mkdir -p .repo/local_manifests
+curl -o .repo/local_manifests/violet.xml \
+  https://raw.githubusercontent.com/yureixen/local_manifests/sixteen/violet/yaap.xml
+```
