@@ -4,6 +4,7 @@
   <remote name="deadend" fetch="https://github.com/deadendqg/" />
   <remote name="los" fetch="https://github.com/LineageOS/" />
   <remote name="yeep" fetch="https://github.com/yaap/" />
+  <remote name="exd" fetch="https://github.com/Evolution-X-Devices/" />
   <remote name="gl" fetch="https://gitlab.com/" />
 
   <!-- Device tree -->
@@ -32,6 +33,20 @@
            name="hardware_xiaomi"
            remote="yeep"
            revision="sixteen"
+           clone-depth="1" />
+
+  <!-- Dolby -->
+  <project path="hardware/dolby"
+           name="hardware_dolby"
+           remote="exd"
+           revision="bka"
+           clone-depth="1" />
+
+  <!-- MiuiCamera -->
+  <project path="vendor/xiaomi/miuicamera"
+           name="ZorEl212/vendor_xiaomi_miuicamera"
+           remote="gitlab"
+           revision="anx-ginkgo"
            clone-depth="1" />
 
   <remove-project name="GrapheneOS/platform_external_vanadium" />
