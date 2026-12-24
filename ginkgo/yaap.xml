@@ -45,7 +45,7 @@
   <!-- MiuiCamera -->
   <project path="vendor/xiaomi/miuicamera"
            name="ZorEl212/vendor_xiaomi_miuicamera"
-           remote="gitlab"
+           remote="gl"
            revision="anx-ginkgo"
            clone-depth="1" />
 
