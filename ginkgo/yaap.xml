@@ -42,13 +42,6 @@
            revision="bka"
            clone-depth="1" />
 
-  <!-- MiuiCamera -->
-  <project path="vendor/xiaomi/miuicamera"
-           name="ZorEl212/vendor_xiaomi_miuicamera"
-           remote="gl"
-           revision="anx-ginkgo"
-           clone-depth="1" />
-
   <remove-project name="GrapheneOS/platform_external_vanadium" />
   <project path="external/vanadium"
            name="GrapheneOS/platform_external_vanadium"
