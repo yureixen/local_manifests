@@ -3,6 +3,7 @@
 
   <remote name="deadend" fetch="https://github.com/deadendqg/" />
   <remote name="los" fetch="https://github.com/LineageOS/" />
+  <remote name="clo" fetch="https://github.com/The-Clover-Project/" />
   <remote name="exd" fetch="https://github.com/Evolution-X-Devices/" />
 
   <!-- Device tree -->
@@ -28,9 +29,9 @@
 
   <!-- Xiaomi hardware/HAL -->
   <project path="hardware/xiaomi"
-           name="android_hardware_xiaomi"
-           remote="los"
-           revision="lineage-23.2"
+           name="hardware_xiaomi"
+           remote="clo"
+           revision="16-qpr2"
            clone-depth="1" />
   
   <!-- Dolby -->
