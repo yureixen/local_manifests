@@ -9,7 +9,7 @@
   <project path="device/xiaomi/onclite"
            name="android_device_xiaomi_onclite"
            remote="ao"
-           revision="arrow-13"
+           revision="arrow-13.1"
            clone-depth="1" />
 
   <!-- Vendor blobs -->
@@ -33,9 +33,16 @@
            revision="lineage-20.0"
            clone-depth="1" />
 
-  <!-- Xiaomi hardware/HAL-->
+  <!-- Xiaomi hardware/HAL -->
   <project path="hardware/xiaomi"
            name="android_hardware_xiaomi"
+           remote="ad"
+           revision="arrow-13.1"
+           clone-depth="1" />
+  
+  <!-- GCamGOPrebuilt -->
+  <project path="packages/apps/GCamGOPrebuilt"
+           name="android_packages_apps_GCamGOPrebuilt"
            remote="ad"
            revision="arrow-13.1"
            clone-depth="1" />
