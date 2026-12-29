@@ -1,0 +1,51 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<manifest>
+
+  <remote name="deadend" fetch="https://github.com/deadendqg/" />
+  <remote name="pos" fetch="https://github.com/PixelOS-AOSP/" />
+  <remote name="posd" fetch="https://github.com/PixelOS-Devices/" />
+  <remote name="np" fetch="https://gitlab.com/NoPrincessHere/" />
+
+  <!-- Device tree -->
+  <project path="device/xiaomi/sweet"
+           name="android_device_xiaomi_sweet"
+           remote="deadend"
+           revision="seventeen"
+           clone-depth="1" />
+
+  <!-- Vendor blobs -->
+  <project path="vendor/xiaomi/sweet"
+           name="proprietary_vendor_xiaomi_sweet"
+           remote="deadend"
+           revision="seventeen"
+           clone-depth="1" />
+
+  <!-- Kernel source -->
+  <project path="kernel/xiaomi/sm6150"
+           name="android_kernel_xiaomi_sm6150"
+           remote="posd"
+           revision="seventeen"
+           clone-depth="1" />
+
+  <!-- Xiaomi hardware/HAL -->
+  <project path="hardware/xiaomi"
+           name="android_hardware_xiaomi"
+           remote="pos"
+           revision="seventeen"
+           clone-depth="1" />
+
+  <!-- MIUI Camera -->
+  <project path="vendor/miuicamera-sweet"
+           name="proprietary_vendor_miuicamera-sweet"
+           remote="np"
+           revision="seventeen"
+           clone-depth="1" />
+
+  <!-- Dolby -->
+  <project path="vendor/oneplus/dolby"
+           name="proprietary_vendor_oneplus_dolby"
+           remote="np"
+           revision="seventeen"
+           clone-depth="1" />
+
+</manifest>
