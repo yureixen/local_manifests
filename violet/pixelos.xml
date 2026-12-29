@@ -1,59 +1,52 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <manifest>
 
-  <remote name="yureixen" fetch="https://github.com/yureixen/" />
-  <remote name="los" fetch="https://github.com/LineageOS/" />
-  <remote name="tm" fetch="https://github.com/TheMuppets/" />
+  <remote name="deadend" fetch="https://github.com/deadendqg/" />
   <remote name="pos" fetch="https://github.com/PixelOS-AOSP/" />
-  <remote name="exd" fetch="https://github.com/Evolution-X-Devices/" />
+  <remote name="posd" fetch="https://github.com/PixelOS-Devices/" />
+  <remote name="sm6150" fetch="https://github.com/xiaomi-sm6150/" />
+  <remote name="np" fetch="https://gitlab.com/NoPrincessHere/" />
 
   <!-- Device tree -->
   <project path="device/xiaomi/violet"
            name="android_device_xiaomi_violet"
-           remote="yureixen"
-           revision="pixelos-16"
-           clone-depth="1" />
-
-  <!-- Common device tree -->
-  <project path="device/xiaomi/sm6150-common"
-           name="android_device_xiaomi_sm6150-common"
-           remote="yureixen"
-           revision="sixteen"
+           remote="deadend"
+           revision="seventeen"
            clone-depth="1" />
 
   <!-- Vendor blobs -->
   <project path="vendor/xiaomi/violet"
            name="proprietary_vendor_xiaomi_violet"
-           remote="yureixen"
-           revision="lineage-23"
-           clone-depth="1" />
-
-  <!-- Common vendor -->
-  <project path="vendor/xiaomi/sm6150-common"
-           name="proprietary_vendor_xiaomi_sm6150-common"
-           remote="tm"
-           revision="lineage-23.2"
+           remote="deadend"
+           revision="seventeen"
            clone-depth="1" />
 
   <!-- Kernel source -->
   <project path="kernel/xiaomi/sm6150"
            name="android_kernel_xiaomi_sm6150"
-           remote="los"
-           revision="lineage-23.2"
+           remote="posd"
+           revision="seventeen"
            clone-depth="1" />
 
   <!-- Xiaomi hardware/HAL -->
   <project path="hardware/xiaomi"
            name="android_hardware_xiaomi"
            remote="pos"
-           revision="sixteen-qpr2"
+           revision="seventeen"
            clone-depth="1" />
-  
+
+  <!-- MIUI Camera -->
+  <project path="vendor/miuicamera-violet"
+           name="proprietary_vendor_miuicamera-violet"
+           remote="sm6150"
+           revision="seventeen"
+           clone-depth="1" />
+
   <!-- Dolby -->
-  <project path="hardware/dolby"
-           name="hardware_dolby"
-           remote="exd"
-           revision="bka"
+  <project path="vendor/oneplus/dolby"
+           name="proprietary_vendor_oneplus_dolby"
+           remote="np"
+           revision="seventeen"
            clone-depth="1" />
 
 </manifest>
