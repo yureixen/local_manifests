@@ -32,27 +32,6 @@ curl -o .repo/local_manifests/a51.xml \
   https://raw.githubusercontent.com/yureixen/local_manifests/sixteen/a51/lineage.xml
 ```
 
-### ginkgo
-```bash
-mkdir -p .repo/local_manifests
-curl -o .repo/local_manifests/ginkgo.xml \
-  https://raw.githubusercontent.com/yureixen/local_manifests/sixteen/ginkgo/lineage.xml
-```
-
-### sweet
-```bash
-mkdir -p .repo/local_manifests
-curl -o .repo/local_manifests/sweet.xml \
-  https://raw.githubusercontent.com/yureixen/local_manifests/sixteen/sweet/lineage.xml
-```
-
-### violet
-```bash
-mkdir -p .repo/local_manifests
-curl -o .repo/local_manifests/violet.xml \
-  https://raw.githubusercontent.com/yureixen/local_manifests/sixteen/violet/lineage.xml
-```
-
 # LunarisAOSP
 
 ### a51
@@ -85,11 +64,4 @@ curl -o .repo/local_manifests/violet.xml \
 mkdir -p .repo/local_manifests
 curl -o .repo/local_manifests/ginkgo.xml \
   https://raw.githubusercontent.com/yureixen/local_manifests/sixteen/ginkgo/yaap.xml
-```
-
-### violet
-```bash
-mkdir -p .repo/local_manifests
-curl -o .repo/local_manifests/violet.xml \
-  https://raw.githubusercontent.com/yureixen/local_manifests/sixteen/violet/yaap.xml
 ```
